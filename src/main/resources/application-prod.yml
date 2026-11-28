@@ -41,3 +41,6 @@ cors:
       dividend-sync:
         cron: "0 0 2 * * *"
         timezone: "America/Toronto"
+      cache-refresh:
+        cron: "0 30 2 * * *"
+        timezone: "America/Toronto"
