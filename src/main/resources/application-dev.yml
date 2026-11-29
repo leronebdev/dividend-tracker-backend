@@ -26,7 +26,7 @@ cors:
 
 dividend-tracker:
   fx:
-    api-url: "https://api.frankfurter.app"
+  api-url: "https://api.frankfurter.app"
   businessquant:
     #base-url: https://data.businessquant.com 
     base-url: http://localhost:8089

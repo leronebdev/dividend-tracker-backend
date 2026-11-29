@@ -22,25 +22,25 @@ application:
 cors:
   allowed-origins: "http://merciful:8080, http://192.168.1.177:8080"
   
-  dividend-tracker:
-    fx:
-      api-url: "https://api.frankfurter.app"
-    businessquant:
+dividend-tracker:
+  fx:
+    api-url: "https://api.frankfurter.app"
+  businessquant:
       base-url: https://data.businessquant.com       
       api-key: 044a92df37d4871de99c2ef2dd59b99e
-    finnhub:
+  finnhub:
       base-url: https://finnhub.io/api/v1
       api-key: dbv15l1r01qrflsn653gdbv15l1r01qrflsn6540
-    alphavantage: 
+  alphavantage: 
       base-url: https://www.alphavantage.co
       api-key: 2XGAG18GOK0C7BRO
-    eodhd:  
+  eodhd:  
       base-url: https://eodhd.com/api
       api-key: 6b0080829e62c7.04887836
-    jobs:
-      dividend-sync:
-        cron: "0 0 2 * * *"
-        timezone: "America/Toronto"
-      cache-refresh:
-        cron: "0 30 2 * * *"
-        timezone: "America/Toronto"
+  jobs:
+    dividend-sync:
+      cron: "0 0 2 * * *"
+      timezone: "America/Toronto"
+    cache-refresh:
+      cron: "0 30 2 * * *"
+      timezone: "America/Toronto"
