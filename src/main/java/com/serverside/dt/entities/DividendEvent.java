@@ -24,6 +24,9 @@ public class DividendEvent {
 
     @Column(name = "stock_id", nullable = false)
     private UUID stockId;
+    
+    @Column(name = "event_type_id", nullable = false)
+    private Integer eventTypeId;
 
     @Column(name = "stock_dividend_detail_id", nullable = false)
     private UUID stockDividendDetailId;

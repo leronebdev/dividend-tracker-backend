@@ -12,6 +12,7 @@ public class DividendEventDTO {
     private UUID stockId;
     private UUID stockDividendDetailId;
     private Integer taxRuleId;
+    private Integer eventTypeId;
     private BigDecimal sharesAtEvent;
     private BigDecimal totalAmount;
     private BigDecimal fxRate;
