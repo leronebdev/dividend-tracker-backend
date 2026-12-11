@@ -178,6 +178,8 @@ public class DividendEventServiceImpl implements DividendEventService {
 					.currency(stock.getCurrencyCode()).dividendPerShare(details.getDividendPerShare())
 					.frequency(String.valueOf(frequency.getPeriodsPerYear())).payoutDate(details.getPayoutDate())
 					.fxRate(event.getFxRate()).shares(accountStock.getShares()).source("historical")
+					.eventTypeId(event.getEventTypeId())
+					.createdDate(event.getCreatedDate())
 					.stockId(stock.getId().toString()).ticker(stock.getTicker()).build();
 		}).toList();
 		dividendEventResponse.stream().forEach(der -> calculateTax.calculate(der.getAccount(), der));

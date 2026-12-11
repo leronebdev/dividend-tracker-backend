@@ -2,6 +2,7 @@ package com.serverside.dt.dtos;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 import com.serverside.dt.commands.ICalculatableDividend;
 
@@ -18,6 +19,7 @@ public class DividendEventResponseDTO implements ICalculatableDividend {
     private BigDecimal shares;
     private BigDecimal dividendPerShare;
     private BigDecimal taxesPaid;
+    private Integer eventTypeId;
     private BigDecimal fxRate;
     private Integer taxRuleId;
     private BigDecimal amount;
@@ -25,4 +27,5 @@ public class DividendEventResponseDTO implements ICalculatableDividend {
     private LocalDate payoutDate;
     private String frequency;
     private String source;
+    private LocalDateTime createdDate;
 }

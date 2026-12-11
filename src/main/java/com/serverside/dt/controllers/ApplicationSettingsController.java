@@ -16,7 +16,7 @@ public class ApplicationSettingsController {
 
     private final ApplicationSettingsService service;
 
-    @GetMapping("/")
+    @GetMapping
     public ResponseEntity<ApplicationSettingsDTO>
             getPortfolioActivityViewedDate() {
 
